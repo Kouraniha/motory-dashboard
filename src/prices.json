@@ -194,7 +194,7 @@
       "ha": 120000,
       "da": 125000,
       "syarah_url": "https://syarah.com/filters?make_id=60&model_id=227&condition_id=1",
-      "syarah_price": 35000,
+      "syarah_price": 30000,
       "last_updated": "2026-12-12"
     },
     {
@@ -207,7 +207,7 @@
       "ha": 125000,
       "da": 126300,
       "syarah_url": "https://syarah.com/filters?make_id=95&model_id=2303&condition_id=1",
-      "syarah_price": 124200,
+      "syarah_price": 143750,
       "last_updated": "2026-12-12"
     },
     {
@@ -359,7 +359,7 @@
       "ha": 78000,
       "da": 81880,
       "syarah_url": "https://syarah.com/filters?make_id=36&model_id=2211&condition_id=1",
-      "syarah_price": 35000,
+      "syarah_price": 30000,
       "last_updated": "2026-12-12"
     }
   ]
